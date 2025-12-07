@@ -1,0 +1,18 @@
+#products {
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#tbl-header {
+    width: 80%;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+table.table th,
+table.table td {
+    text-align: center;
+    vertical-align: middle;
+}
